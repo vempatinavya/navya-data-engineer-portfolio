@@ -7,7 +7,8 @@ A responsive personal portfolio website with a modern dark-blue theme.
 - About and technical skills
 - Three illustrative data engineering portfolio builds
 - Professional experience
-- GitHub contact link
+- Experience, certifications and education
+- Resume section
 
 ## Tech stack
 HTML · CSS · JavaScript · GitHub Pages
@@ -25,4 +26,4 @@ https://vempatinavya.github.io/navya-data-engineer-portfolio/
 - Add a resume PDF only when you are ready to make it public, then add its link to the page.
 - Add a professional email or LinkedIn URL if you want visitors to contact you outside GitHub.
 
-**Note:** The three project cards currently describe portfolio build concepts; they are not presented as verified production deployments.
+**Note:** The two project cards describe portfolio build concepts; they are not presented as verified production deployments.
